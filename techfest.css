@@ -1,0 +1,195 @@
+/* =========================================================
+   Student Name: [usman]
+   Roll Number:  [261030]
+   Course:       CS-181L Application of ICT Lab (Lab 11)
+   File:         techfest.css
+   ========================================================= */
+
+/* ---------- 1. Global Reset & Box Model ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f3; /* HEX colour */
+  color: darkslategray;      /* Named colour */
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- 2. Header & Navigation Menu (Lists) ---------- */
+.top {
+  background-color: hsl(168, 55%, 22%); /* HSL colour: Deep Emerald */
+  padding: 24px 20px 0;
+  text-align: center;
+  border-bottom: 4px solid #ff6b35;
+}
+
+#title {
+  font-family: Georgia, "Times New Roman", serif;
+  color: rgb(255, 255, 255); /* RGB colour */
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin: 0 0 16px;
+}
+
+.menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Child selector (>) */
+.menu > li {
+  display: inline-block;
+  margin: 0 4px;
+}
+
+/* Descendant selector */
+.menu a {
+  display: inline-block;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 6px 6px 0 0;
+}
+
+/* Attribute selector ([ ]) */
+.menu a[href^="#"] {
+  letter-spacing: 1px;
+}
+
+/* ---------- 3. Content Panels (Box Model & Borders) ---------- */
+section.panel {
+  max-width: 780px;
+  margin: 24px auto;
+  padding: 20px 28px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5d1;
+  border-top: 5px solid hsl(168, 55%, 22%);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.10); /* RGBA colour */
+}
+
+/* Group selector */
+h1, h2 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.panel h2 {
+  color: hsl(168, 55%, 22%);
+  font-size: 1.6em;
+  margin-top: 0;
+  border-bottom: 1px solid #e2e8e5;
+  padding-bottom: 8px;
+}
+
+.lead {
+  font-size: 17px;
+  color: #2c3e3a;
+}
+
+/* ---------- 4. Events List ---------- */
+.events {
+  list-style-type: circle;
+  list-style-position: inside;
+  padding-left: 8px;
+}
+
+.events li {
+  padding: 6px 0;
+  font-size: 16px;
+}
+
+/* ---------- 5. Timetable (Tables) ---------- */
+.timetable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.timetable caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: bold;
+  font-size: 1.1em;
+  color: #ff6b35;
+  padding-bottom: 8px;
+}
+
+.timetable th,
+.timetable td {
+  border: 1px solid #c5d1cc;
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.timetable th {
+  background-color: hsl(168, 55%, 22%);
+  color: #ffffff;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+/* ---------- 6. Pseudo-classes & Pseudo-elements ---------- */
+.menu a:hover {
+  background-color: #ff6b35;
+  color: #ffffff;
+}
+
+a:focus {
+  outline: 3px solid #ff6b35;
+  outline-offset: 2px;
+}
+
+.events li:first-child {
+  font-weight: bold;
+  color: hsl(168, 55%, 22%);
+}
+
+.timetable tr:nth-child(even) {
+  background-color: #e8f1ee;
+}
+
+.timetable tr:hover {
+  background-color: rgba(255, 107, 53, 0.15);
+}
+
+.panel h2::before {
+  content: "\25C6  ";
+  color: #ff6b35;
+  font-size: 0.85em;
+}
+
+.lead::first-letter {
+  font-size: 2.3em;
+  font-weight: bold;
+  color: #ff6b35;
+  float: left;
+  margin-right: 8px;
+  line-height: 1;
+}
+
+#foot::after {
+  content: " | Fall 2026";
+  font-weight: bold;
+  color: #ff6b35;
+}
+
+/* ---------- 7. Footer (ID Selector) ---------- */
+#foot {
+  max-width: 780px;
+  margin: 30px auto 20px;
+  padding: 16px;
+  text-align: center;
+  font-size: 14px;
+  color: #4a5d58;
+  border-top: 2px dashed #9fb3ac;
+}
